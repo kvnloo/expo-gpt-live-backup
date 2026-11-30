@@ -1,0 +1,5 @@
+int string agent_call_channel 0x0
+int string agent_call_text 0x0
+int string agent_control_description 0x0
+int string agent_control_label 0x0
+int xml agent_control_service 0x0

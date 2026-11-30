@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+string agent_call_channel
+string agent_call_text
+string agent_control_description
+string agent_control_label
+xml agent_control_service
